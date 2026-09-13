@@ -26,6 +26,8 @@ from medfscil.images import THUMBS_PACK
 from medfscil import plots
 from medfscil.router import route, decision_card, evidence_rows, why_markdown
 
+import utils.transport
+import utils.session
 READY = [d for d in DATASETS if STORE.available_backbones(d)]
 if not READY:
     raise SystemExit('No cached features found. Run scripts/extract_features.py first.')
